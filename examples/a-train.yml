@@ -1,0 +1,42 @@
+name: a-train
+
+on:
+  # _target: the workflow on main runs, not the pull request's own copy.
+  pull_request_target:
+    types: [labeled, unlabeled, closed]
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+  workflow_dispatch:
+
+# One at a time. queue: max keeps every waiting run: by default a newer run
+# replaces the waiting one, and the newer one may have nothing to do (another
+# label, say) where the older one did.
+concurrency:
+  group: a-train
+  queue: max
+
+permissions: {}
+
+jobs:
+  merge:
+    name: Merge in order
+    # Only what can change the order: a merge label, a closed PR, or CI that
+    # failed. When CI passes, GitHub merges by itself, which closes the PR.
+    if: >-
+      github.event_name == 'workflow_dispatch'
+      || github.event.action == 'closed'
+      || (contains(fromJSON('["merge", "merge next"]'), github.event.label.name)
+          && !(github.event.action == 'unlabeled' && github.event.sender.type == 'Bot'))
+      || (github.event.workflow_run.event == 'pull_request'
+          && contains(fromJSON('["failure", "cancelled", "timed_out"]'),
+                      github.event.workflow_run.conclusion))
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    steps:
+      - uses: peterlada/a-train@main
+        with:
+          client-id: ${{ vars.A_TRAIN_CLIENT_ID }}
+          private-key: ${{ secrets.A_TRAIN_KEY }}
+          allow: peterlada
+          timezone: Europe/Paris

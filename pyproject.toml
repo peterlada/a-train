@@ -1,0 +1,21 @@
+[project]
+name = "a-train"
+version = "0"
+description = "Merges labelled pull requests one at a time, first labelled first"
+requires-python = ">=3.12"
+
+[dependency-groups]
+dev = ["pytest", "pytest-bdd", "ruff"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 96
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

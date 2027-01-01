@@ -1,0 +1,33 @@
+name: a-train
+description: Merges labelled pull requests one at a time, first labelled first
+
+inputs:
+  client-id:
+    description: The client ID of your a-train GitHub App
+    required: true
+  private-key:
+    description: The app's private key
+    required: true
+  allow:
+    description: Who may add the labels, as logins separated by commas. Empty means anyone who can label.
+    default: ""
+  timezone:
+    description: For the times on the board, such as Europe/Paris
+    default: UTC
+
+runs:
+  using: composite
+  steps:
+    # Not the workflow's own token: GitHub doesn't start CI, or the deploy
+    # after a merge, for what that one does.
+    - uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+      id: app
+      with:
+        client-id: ${{ inputs.client-id }}
+        private-key: ${{ inputs.private-key }}
+    - shell: bash
+      run: python3 "$GITHUB_ACTION_PATH/a_train.py"
+      env:
+        GH_TOKEN: ${{ steps.app.outputs.token }}
+        A_TRAIN_ALLOW: ${{ inputs.allow }}
+        A_TRAIN_TIMEZONE: ${{ inputs.timezone }}
