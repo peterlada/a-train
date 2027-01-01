@@ -1,10 +1,15 @@
 # a-train
 
+![a-train: an A made of rails running uptown, with piano keys for sleepers](logo/a-train.svg)
+
 Merges pull requests one at a time, in the order you labelled them. It is a
 small merge queue for a GitHub repo, made of labels and one workflow, with no
 server.
 
-Named after "Take the A Train". Say "the A train".
+Named after "Take the A Train", Duke Ellington's signature tune. Billy Strayhorn
+wrote it from Ellington's directions to his home in Harlem, which began with
+that train. The logo is those directions: the rails run uptown, and home is the
+stop at the top. Say "the A train".
 
 ## Using it
 
