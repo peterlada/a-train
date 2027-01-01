@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="a-train">
+  <title>a-train</title>
+  <rect width="512" height="512" fill="#F4A81D"/>
+  <path fill="#FFF1D6" d="M133 424L208 260H304L379 424Z"/>
+  <g fill="#17151F">
+    <path d="M241 300H322L336 330H241ZM236 362H350L364 392H236Z"/>
+    <path d="M224 226H288L305 262H207Z"/>
+    <path d="M281 104H231L85 424H135Z"/>
+    <path d="M231 104H281L427 424H377Z"/>
+  </g>
+  <path stroke="#17151F" stroke-width="6" d="M183 315H241M155 377H236"/>
+  <circle cx="256" cy="104" r="68" fill="#17151F"/>
+  <circle cx="256" cy="104" r="50" fill="#D93A2B"/>
+</svg>
