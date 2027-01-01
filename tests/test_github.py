@@ -151,3 +151,14 @@ def test_the_board_is_only_written_when_it_changes():
     github = Canned([{"number": 3, "body": "older"}], {})
     github.show_board("Merge queue", "text")
     assert github.asked[1] == ("PATCH", "repos/someone/thing/issues/3", {"body": "text"})
+
+
+def test_a_dry_run_changes_nothing(monkeypatch, capsys):
+    asked = []
+    monkeypatch.setattr(GitHub, "call", lambda self, *call: asked.append(call) or [])
+    github = a_train.DryRun("someone/thing", "token")
+    github.comment(PR, "Hello")
+    github.enable_auto_merge(PR, "Change (#7)")
+    github.show_board("Merge queue", "text")
+    assert [method for method, *_ in asked] == ["GET"]
+    assert capsys.readouterr().out.count("would ") == 3
