@@ -1,6 +1,6 @@
 # a-train
 
-![a-train: an A made of rails running uptown, with piano keys for sleepers](logo/a-train.svg)
+![a-train: an A made of rails running uptown, with piano keys for sleepers and a red stop at the top; a subway car is the hyphen](logo/a-train.svg)
 
 Merges pull requests one at a time, in the order you labelled them. It is a
 small merge queue for a GitHub repo, made of labels and one workflow, with no
