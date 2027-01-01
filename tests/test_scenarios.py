@@ -104,6 +104,11 @@ def into(world, number, base):
     world.github.prs[number].pr.base = base
 
 
+@given(parsers.parse("{number:d} comes from a fork"))
+def from_fork(world, number):
+    world.github.prs[number].pr.fork = True
+
+
 @given(parsers.parse("{number:d} needs a review"))
 def needs_review(world, number):
     world.github.prs[number].pr.review = "REVIEW_REQUIRED"

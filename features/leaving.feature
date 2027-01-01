@@ -39,6 +39,19 @@ Feature: Leaving the line
     Then 771 has no merge label
     And the last comment on 771 says "ios-1.3"
 
+  Scenario: A PR from a fork that is behind
+    Given 771 comes from a fork
+    When peterlada labels 771 "merge"
+    Then 771 has no merge label
+    And 771 was updated 0 times
+    And the last comment on 771 says "fork"
+
+  Scenario: A PR from a fork that is up to date
+    Given 771 comes from a fork
+    And 771 is up to date with main
+    When peterlada labels 771 "merge"
+    Then 771 is merged
+
   Scenario: A review is still needed
     Given 771 needs a review
     When peterlada labels 771 "merge"

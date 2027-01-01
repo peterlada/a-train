@@ -38,5 +38,5 @@ jobs:
         with:
           client-id: ${{ vars.A_TRAIN_CLIENT_ID }}
           private-key: ${{ secrets.A_TRAIN_KEY }}
-          allow: peterlada
-          timezone: Europe/Paris
+          allow: your-login # several: one, two; empty: anyone who can label
+          timezone: UTC # or Europe/Paris, for the times on the board
