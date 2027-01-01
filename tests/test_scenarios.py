@@ -229,3 +229,7 @@ def board_says(world, text):
 @then("there is 1 board, and it is pinned")
 def one_board(world):
     assert [board["pinned"] for board in world.github.boards] == [True]
+
+
+def test_that_fails_on_purpose():
+    raise AssertionError("a trial of the merge queue")
