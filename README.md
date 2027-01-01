@@ -38,6 +38,9 @@ Two things it doesn't do:
 - It waits for a required check that never reports. Take the label off to let
   the others go.
 
+If you need more than that, see [the alternatives](docs/alternatives.md),
+with a comparison to Kodiak, the closest one.
+
 ## Setting it up in a repo
 
 1. **Make a GitHub App of your own** (once, for all your repos):
