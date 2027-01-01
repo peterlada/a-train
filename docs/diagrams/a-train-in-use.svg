@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 814 1076" role="img" aria-label="With a-train, each session does its own update, wait and merge when its turn comes. PR 774 waits while 771 merges, then is updated once and tested once." font-family="Inter, system-ui, sans-serif" font-size="14" fill="currentColor">
+  <defs>
+    <marker id="a-train-in-use-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker>
+    <marker id="a-train-in-use-arrow-main" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e3120b"/></marker>
+  </defs>
+  <text x="14" y="26" font-size="17" font-weight="600">Two PRs merge with a-train</text>
+  <rect x="70" y="44" width="70" height="54" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5"/>
+  <text x="105" y="67" text-anchor="middle" font-weight="600">Peter</text>
+  <text x="105" y="86" font-size="13" text-anchor="middle" fill-opacity="0.75">person</text>
+  <rect x="152" y="44" width="140" height="54" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5"/>
+  <text x="222" y="67" text-anchor="middle" font-weight="600">Site session</text>
+  <text x="222" y="86" font-size="13" text-anchor="middle" fill-opacity="0.75">PR 774</text>
+  <rect x="325" y="44" width="140" height="54" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5"/>
+  <text x="395" y="67" text-anchor="middle" font-weight="600">Android session</text>
+  <text x="395" y="86" font-size="13" text-anchor="middle" fill-opacity="0.75">PR 771</text>
+  <rect x="498" y="44" width="140" height="54" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5"/>
+  <text x="568" y="67" text-anchor="middle" font-weight="600">a-train</text>
+  <text x="568" y="86" font-size="13" text-anchor="middle" fill-opacity="0.75">on Peter's Mac</text>
+  <rect x="717" y="44" width="76" height="54" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5"/>
+  <text x="755" y="67" text-anchor="middle" font-weight="600">GitHub</text>
+  <text x="755" y="86" font-size="13" text-anchor="middle" fill-opacity="0.75">repo</text>
+  <line x1="14" y1="106" x2="800" y2="106" stroke="currentColor" stroke-opacity="0.18"/>
+  <text x="14" y="128" font-weight="600">1 Approve</text>
+  <line x1="14" y1="154" x2="800" y2="154" stroke="currentColor" stroke-opacity="0.18"/>
+  <text x="14" y="176" font-weight="600">2 Join</text>
+  <line x1="14" y1="290" x2="800" y2="290" stroke="currentColor" stroke-opacity="0.18"/>
+  <text x="14" y="312" font-weight="600">3 Take turns</text>
+  <line x1="14" y1="402" x2="800" y2="402" stroke="currentColor" stroke-opacity="0.18"/>
+  <text x="14" y="424" font-weight="600">4 Update 771</text>
+  <line x1="14" y1="468" x2="800" y2="468" stroke="currentColor" stroke-opacity="0.18"/>
+  <text x="14" y="490" font-weight="600">5 Test 771</text>
+  <line x1="14" y1="554" x2="800" y2="554" stroke="currentColor" stroke-opacity="0.18"/>
+  <text x="14" y="576" font-weight="600">6 Merge 771</text>
+  <line x1="14" y1="654" x2="800" y2="654" stroke="currentColor" stroke-opacity="0.18"/>
+  <text x="14" y="676" font-weight="600">7 Next</text>
+  <line x1="14" y1="720" x2="800" y2="720" stroke="currentColor" stroke-opacity="0.18"/>
+  <text x="14" y="742" font-weight="600">8 Update 774</text>
+  <line x1="14" y1="786" x2="800" y2="786" stroke="currentColor" stroke-opacity="0.18"/>
+  <text x="14" y="808" font-weight="600">9 Test 774</text>
+  <line x1="14" y1="872" x2="800" y2="872" stroke="currentColor" stroke-opacity="0.18"/>
+  <text x="14" y="894" font-weight="600">10 Merge 774</text>
+  <line x1="105" y1="136" x2="748" y2="136" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow)"/>
+  <text x="480" y="128" font-size="13.5" text-anchor="middle">approves 771, then 774 within a minute</text>
+  <rect x="389" y="196" width="12" height="304" rx="2" fill="currentColor" fill-opacity="0.55" stroke="currentColor" stroke-width="1"/>
+  <rect x="216" y="222" width="12" height="158" rx="2" fill="currentColor" fill-opacity="0.55" stroke="currentColor" stroke-width="1"/>
+  <line x1="402" y1="212" x2="561" y2="212" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow)"/>
+  <text x="481.5" y="204" font-size="13.5" text-anchor="middle">a-train add 771</text>
+  <line x1="229" y1="262" x2="561" y2="262" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow)"/>
+  <text x="308.5" y="254" font-size="13.5" text-anchor="middle">a-train add 774</text>
+  <line x1="402" y1="312" x2="561" y2="312" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow)"/>
+  <text x="481.5" y="304" font-size="13.5" text-anchor="middle">a-train wait 771</text>
+  <line x1="561" y1="340" x2="402" y2="340" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow)"/>
+  <text x="481.5" y="332" font-size="13.5" text-anchor="middle">your turn</text>
+  <line x1="229" y1="372" x2="561" y2="372" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow)"/>
+  <text x="308.5" y="364" font-size="13.5" text-anchor="middle">a-train wait 774</text>
+  <rect x="216" y="380" width="12" height="326" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="208" y="455" font-size="13.5" text-anchor="end">waits</text>
+  <line x1="402" y1="436" x2="748" y2="436" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow)"/>
+  <text x="500" y="428" font-size="13.5" text-anchor="middle">gh pr update-branch 771</text>
+  <line x1="402" y1="518" x2="710" y2="518" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow)"/>
+  <text x="500" y="510" font-size="13.5" text-anchor="middle">gh pr checks 771 --watch</text>
+  <rect x="710" y="482" width="90" height="58" rx="6" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+  <text x="755" y="508" font-size="13.5" text-anchor="middle" font-weight="600">CI on 771</text>
+  <text x="755" y="526" font-size="13" text-anchor="middle">3.5 min</text>
+  <rect x="389" y="500" width="12" height="66" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="389" y="566" width="12" height="94" rx="2" fill="currentColor" fill-opacity="0.55" stroke="currentColor" stroke-width="1"/>
+  <line x1="402" y1="594" x2="748" y2="594" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow)"/>
+  <text x="500" y="586" font-size="13.5" text-anchor="middle">gh pr merge 771 --squash</text>
+  <line x1="402" y1="636" x2="561" y2="636" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow)"/>
+  <text x="481.5" y="628" font-size="13.5" text-anchor="middle">a-train done 771</text>
+  <line x1="561" y1="694" x2="229" y2="694" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow)"/>
+  <text x="480" y="686" font-size="13.5" text-anchor="middle">774's wait ends: your turn</text>
+  <rect x="216" y="706" width="12" height="112" rx="2" fill="currentColor" fill-opacity="0.55" stroke="currentColor" stroke-width="1"/>
+  <line x1="229" y1="758" x2="748" y2="758" stroke="#e3120b" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow-main)"/>
+  <text x="330" y="750" font-size="13.5" text-anchor="middle" fill="#e3120b">gh pr update-branch 774</text>
+  <line x1="229" y1="836" x2="710" y2="836" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow)"/>
+  <text x="330" y="828" font-size="13.5" text-anchor="middle">gh pr checks 774 --watch</text>
+  <rect x="710" y="800" width="90" height="58" rx="6" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5"/>
+  <text x="755" y="826" font-size="13.5" text-anchor="middle" font-weight="600">CI on 774</text>
+  <text x="755" y="844" font-size="13" text-anchor="middle">3.5 min</text>
+  <rect x="216" y="818" width="12" height="66" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="216" y="884" width="12" height="94" rx="2" fill="currentColor" fill-opacity="0.55" stroke="currentColor" stroke-width="1"/>
+  <line x1="229" y1="912" x2="748" y2="912" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow)"/>
+  <text x="330" y="904" font-size="13.5" text-anchor="middle">gh pr merge 774 --squash</text>
+  <line x1="229" y1="954" x2="561" y2="954" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-in-use-arrow)"/>
+  <text x="308.5" y="946" font-size="13.5" text-anchor="middle">a-train done 774</text>
+  <text x="14" y="1058" font-size="13">Commands are the ones each session runs. a-train itself only answers them.</text>
+  <line x1="105" y1="98" x2="105" y2="136" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="222" y1="98" x2="222" y2="222" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="222" y1="978" x2="222" y2="992" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="395" y1="98" x2="395" y2="115" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="395" y1="133" x2="395" y2="196" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="395" y1="660" x2="395" y2="673" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="395" y1="691" x2="395" y2="737" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="395" y1="755" x2="395" y2="815" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="395" y1="833" x2="395" y2="891" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="395" y1="909" x2="395" y2="992" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="568" y1="98" x2="568" y2="115" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="568" y1="133" x2="568" y2="415" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="568" y1="433" x2="568" y2="497" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="568" y1="515" x2="568" y2="573" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="568" y1="591" x2="568" y2="673" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="568" y1="691" x2="568" y2="992" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="755" y1="98" x2="755" y2="482" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="755" y1="540" x2="755" y2="800" stroke="currentColor" stroke-opacity="0.45"/>
+  <line x1="755" y1="858" x2="755" y2="992" stroke="currentColor" stroke-opacity="0.45"/>
+  <rect x="14" y="1018" width="12" height="16" rx="2" fill="currentColor" fill-opacity="0.55" stroke="currentColor" stroke-width="1"/>
+  <text x="34" y="1031" font-size="13">does the work</text>
+  <rect x="150" y="1018" width="12" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="170" y="1031" font-size="13">waits, still on duty</text>
+  <line x1="322" y1="1017" x2="322" y2="1035" stroke="currentColor" stroke-opacity="0.45"/>
+  <text x="334" y="1031" font-size="13">free to do other work</text>
+  <line x1="582" y1="1026" x2="610" y2="1026" stroke="#e3120b" stroke-width="2"/>
+  <text x="618" y="1031" font-size="13">774's only update</text>
+</svg>

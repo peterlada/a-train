@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 668" role="img" aria-label="a-train is one command and one file on Peter&#x27;s Mac. It only keeps the order: the Claude Code session whose turn it is does the merging on GitHub." font-family="Inter, system-ui, sans-serif" font-size="14" fill="currentColor">
+  <defs>
+    <marker id="a-train-parts-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker>
+    <marker id="a-train-parts-arrow-main" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e3120b"/></marker>
+  </defs>
+  <text x="20" y="26" font-size="17" font-weight="600">What a-train is made of</text>
+  <rect x="40" y="46" width="270" height="66" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5"/>
+  <text x="175" y="75" font-size="15" text-anchor="middle" font-weight="600">Peter</text>
+  <text x="175" y="93" font-size="13" text-anchor="middle" fill-opacity="0.75">[person]</text>
+  <rect x="20" y="186" width="310" height="430" rx="6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="36" y="602" font-weight="600">Peter's Mac</text>
+  <rect x="40" y="206" width="270" height="96" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5"/>
+  <text x="175" y="241" font-size="15" text-anchor="middle" font-weight="600">Claude Code sessions</text>
+  <text x="175" y="259" font-size="13" text-anchor="middle" fill-opacity="0.75">[one each: Android, iOS, site, web]</text>
+  <text x="175" y="278" font-size="13" text-anchor="middle">each works in its own git worktree</text>
+  <rect x="40" y="374" width="270" height="80" rx="6" fill="#e3120b" fill-opacity="0.05" stroke="#e3120b" stroke-width="2"/>
+  <text x="175" y="401" font-size="15" text-anchor="middle" font-weight="600">a-train</text>
+  <text x="175" y="419" font-size="13" text-anchor="middle" fill-opacity="0.75">[Python command]</text>
+  <text x="175" y="438" font-size="13" text-anchor="middle">says whose turn it is</text>
+  <rect x="40" y="500" width="270" height="80" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5"/>
+  <text x="175" y="527" font-size="15" text-anchor="middle" font-weight="600">log.jsonl</text>
+  <text x="175" y="545" font-size="13" text-anchor="middle" fill-opacity="0.75">[file in .git/a-train/]</text>
+  <text x="175" y="564" font-size="13" text-anchor="middle">every change to the line, in order</text>
+  <rect x="590" y="186" width="190" height="136" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5"/>
+  <text x="685" y="223" font-size="15" text-anchor="middle" font-weight="600">GitHub</text>
+  <text x="685" y="241" font-size="13" text-anchor="middle" fill-opacity="0.75">[peterlada/motdujour]</text>
+  <text x="685" y="260" font-size="13" text-anchor="middle">pull requests,</text>
+  <text x="685" y="278" font-size="13" text-anchor="middle">Actions checks,</text>
+  <text x="685" y="296" font-size="13" text-anchor="middle">the main branch</text>
+  <path d="M310 79 H685 V183" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-parts-arrow)"/>
+  <text x="497" y="69" font-size="13.5" text-anchor="middle">approves each PR, on the web or phone</text>
+  <line x1="175" y1="112" x2="175" y2="203" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-parts-arrow)"/>
+  <text x="187" y="142" font-size="13.5">gives them work, and says</text>
+  <text x="187" y="160" font-size="13.5">when a PR is approved</text>
+  <line x1="310" y1="254" x2="587" y2="254" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-parts-arrow)"/>
+  <text x="458" y="226" font-size="13.5" text-anchor="middle">update the branch, wait</text>
+  <text x="458" y="244" font-size="13.5" text-anchor="middle">for CI, merge the PR</text>
+  <text x="458" y="274" font-size="13" text-anchor="middle" fill-opacity="0.75">(gh, over HTTPS)</text>
+  <line x1="175" y1="302" x2="175" y2="371" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-parts-arrow)"/>
+  <text x="187" y="333" font-size="13.5">add, wait, done</text>
+  <text x="187" y="351" font-size="13.5">(shell)</text>
+  <line x1="175" y1="454" x2="175" y2="497" stroke="currentColor" stroke-width="1.5" marker-end="url(#a-train-parts-arrow)"/>
+  <text x="187" y="480" font-size="13.5">reads it, adds lines</text>
+  <text x="370" y="392" font-size="15" font-weight="600">a-train has no line to GitHub.</text>
+  <text x="370" y="414" font-size="13.5">It can't merge, and it doesn't know whether</text>
+  <text x="370" y="432" font-size="13.5">a PR is approved, green or already merged.</text>
+  <text x="370" y="450" font-size="13.5">It believes what the sessions tell it.</text>
+  <text x="370" y="500" font-weight="600">Key</text>
+  <rect x="370" y="514" width="30" height="18" rx="6" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5"/>
+  <text x="410" y="528" font-size="13">something that runs, or keeps data</text>
+  <rect x="370" y="542" width="30" height="18" rx="6" fill="#e3120b" fill-opacity="0.05" stroke="#e3120b" stroke-width="2"/>
+  <text x="410" y="556" font-size="13">the new part</text>
+  <rect x="370" y="570" width="30" height="18" rx="6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="410" y="584" font-size="13">the computer it's on</text>
+  <text x="20" y="650" font-size="13" fill-opacity="0.75">All worktrees of one clone share .git, so every session sees the same line. Another clone has its own.</text>
+</svg>
