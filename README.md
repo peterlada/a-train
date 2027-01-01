@@ -67,6 +67,8 @@ works out whose turn it is, does the next step and ends. It keeps nothing
 between runs, so a run that is skipped or repeated does no harm. Nothing runs
 while a PR waits for its CI.
 
+This line is here to conflict with another pull request.
+
 It starts when a merge label is added or removed, when a PR is closed or
 merged, and when CI fails.
 
