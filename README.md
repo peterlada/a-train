@@ -27,8 +27,9 @@ so each one runs its CI once.
 A PR that can't merge gives up its turn: the label comes off, a comment says
 why, and the next PR goes. That happens when CI fails, when it conflicts with
 `main`, when it is a draft, when it needs a review, when it goes into another
-branch, or when someone who isn't allowed to added the label. Put the label
-back to rejoin, at the end of the line.
+branch, or when someone who isn't allowed to added the label. A pull request
+from a fork has to be up to date with `main` already, as a-train can't update
+it. Put the label back to rejoin, at the end of the line.
 
 Two things it doesn't do:
 
@@ -37,11 +38,16 @@ Two things it doesn't do:
 - It waits for a required check that never reports. Take the label off to let
   the others go.
 
+If you need more than that, see [the alternatives](docs/alternatives.md),
+with a comparison to Kodiak, the closest one.
+
 ## Setting it up in a repo
 
-1. **Make a GitHub App** (once, for all your repos), with no webhook and these
-   repository permissions: contents, issues, pull requests and workflows, read
-   and write; checks and commit statuses, read. Install it on the repo.
+1. **Make a GitHub App of your own** (once, for all your repos):
+   [this link](https://github.com/settings/apps/new?name=my-a-train&url=https://github.com/peterlada/a-train&public=false&webhook_active=false&contents=write&issues=write&pull_requests=write&workflows=write&checks=read&statuses=read)
+   fills in the form. Give it a name, which has to be unique on GitHub, and
+   create it. Under Credentials → Key pairs, generate a key; then Install App,
+   on the repos that should use it.
    It needs its own app because GitHub doesn't start CI or deploys for what a
    workflow's built-in token does.
 2. **Store its keys** in the repo: the client ID as the variable
@@ -52,10 +58,11 @@ Two things it doesn't do:
 4. **Make the labels** `merge` and `merge next`.
 5. **Copy [examples/a-train.yml](examples/a-train.yml)** to
    `.github/workflows/`. Set who may label, your timezone, and the name of your
-   CI workflow if it isn't "CI".
+   CI workflow if it isn't "CI". It follows a-train's `main`; put a commit's
+   hash in place of `main` if you would rather choose when to update.
 
-While this repo is private, other repos can only use it after Settings →
-Actions → General → Access → "Accessible from repositories owned by…".
+GitHub needs a paid plan for auto-merge and rulesets in a private repo. In a
+public one they are free.
 
 To run it by hand, for example after changing the setup: Actions → a-train →
 Run workflow.
@@ -73,6 +80,15 @@ about a cent.
 It starts when a merge label is added or removed, when a PR is closed or
 merged, and when CI fails.
 
+## Safety
+
+- The app's key can write to your repo. It stays in your repo's secrets and is
+  only used on GitHub's runners; nothing is sent anywhere else.
+- The workflow runs on `pull_request_target`, so it can read that key. It never
+  checks out or runs a pull request's code.
+- Only people who can label pull requests in your repo can use the queue, and
+  `allow` narrows that to the logins you name.
+
 ## Working on it
 
 The scenarios in [features/](features/) say what it should do; they run against
@@ -87,3 +103,7 @@ To see what it would do in a repo without changing anything:
 ```bash
 GH_TOKEN=$(gh auth token) python3 a_train.py --repo owner/name --dry-run
 ```
+
+## Licence
+
+[MIT](LICENSE)

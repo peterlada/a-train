@@ -49,6 +49,7 @@ class PullRequest:
     head: str = ""
     base: str = "main"
     draft: bool = False
+    fork: bool = False
     review: str | None = None  # GitHub's reviewDecision
     labels: dict[str, Label] = field(default_factory=dict)  # merge labels only
     auto_merge_by: str | None = None
@@ -142,6 +143,11 @@ class Train:
         if pr.review in ("REVIEW_REQUIRED", "CHANGES_REQUESTED"):
             raise CannotMerge("it still needs an approving review.")
         if self.github.is_behind(pr, state.main):
+            if pr.fork:
+                raise CannotMerge(
+                    f"it comes from a fork, which I can't update. Merge `{state.main}` "
+                    "into its branch first."
+                )
             try:
                 pr.head = self.github.update(pr)
             except Conflict:
@@ -222,7 +228,7 @@ query($owner: String!, $name: String!, $labels: [String!]) {
   repository(owner: $owner, name: $name) {
     defaultBranchRef { name }
     pullRequests(states: OPEN, first: 100) { nodes {
-      id number title isDraft baseRefName headRefOid reviewDecision
+      id number title isDraft isCrossRepository baseRefName headRefOid reviewDecision
       autoMergeRequest { enabledAt enabledBy { login } }
       labels(first: 50) { nodes { name } }
       timelineItems(itemTypes: [LABELED_EVENT], last: 100) { nodes {
@@ -342,6 +348,7 @@ class GitHub:
             head=node["headRefOid"],
             base=node["baseRefName"],
             draft=node["isDraft"],
+            fork=node["isCrossRepository"],
             review=node["reviewDecision"],
             labels=labels,
             auto_merge_by=login(auto["enabledBy"]) if auto else None,

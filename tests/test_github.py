@@ -38,6 +38,7 @@ def node(**changes) -> dict:
         "number": 7,
         "title": "Change",
         "isDraft": False,
+        "isCrossRepository": False,
         "baseRefName": "main",
         "headRefOid": "old",
         "reviewDecision": None,
